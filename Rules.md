@@ -45,7 +45,7 @@
 | ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Orders/Attack.png?raw=true)  | атака | | перемещение в соседнюю клетку |
 | ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Orders/Go.png?raw=true)  | ход | -1 | перемещение в соседнюю клетку |
 | ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Orders/Siege.png?raw=true)  | штурм | +2 | перемещение в соседнюю клетку; может использовать только Каркун |
-| ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Orders/Fire.png?raw=true)  | выстрел | +2 | стреляет в раудисе 2 клеток в любом направлении. Нельзя стрелять через горы, форты и мельницы. Если там находится или туда входит враг, наносит ему 2 урона (работают все бонусы/штрафы приказов), если враг выходил из целевой клетки, то это мимо; может использовать только хрюшка. |
+| ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Orders/Fire.png?raw=true)  | выстрел | | стреляет в раудисе 2 клеток в любом направлении. Нельзя стрелять через горы, форты и мельницы. Если там находится или туда входит враг, наносит ему 2 урона (работают все бонусы/штрафы приказов), если враг выходил из целевой клетки, то это мимо; может использовать только хрюшка. |
 | ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Orders/Fortify.png?raw=true)  | укрепление | -1 | строит в клетке щит, одноразовый бонус в обороне +1. |
 | ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Orders/Cure.png?raw=true)  | лечение | -1 | восстанавливает 1 единицу здоровья, если здоровье неполное |
 

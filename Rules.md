@@ -31,10 +31,10 @@
 ## ЮНИТЫ
 |   | Тип юнита | Здоровье | Свойства |
 | ------------- | ------------- | ------------- | ------------- |
-| ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Units/BlueScrat.png?raw=true)  | белка | 5 | |
-| ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Units/RedPig.png?raw=true)  | хрюшка | 4 | может использовать "выстрел" |
-| ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Units/GreenHippo.png?raw=true)  | бегемот | 4 | имеет бонус в обороне +2 |
-| ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Units/YellowKarkun.png?raw=true)  | каркун | 4 | может использовать "штурм" |
+| <img src="https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Units/BlueScrat.png" alt="drawing" width="60"/> | белка | 5 | |
+| <img src="https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Units/RedPig.png" alt="drawing" width="60"/> | хрюшка | 4 | может использовать "выстрел" |
+| <img src="https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Units/GreenHippo.png" alt="drawing" width="60"/> | бегемот | 4 | имеет бонус в обороне +2 |
+| <img src="https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Units/YellowKarkun.png" alt="drawing" width="60"/> | каркун | 4 | может использовать "штурм" |
 
 ## ПРИКАЗЫ
 |   | Приказ | Влияние на бой | Свойства |

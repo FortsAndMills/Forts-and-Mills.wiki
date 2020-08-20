@@ -40,7 +40,7 @@
 |   | Приказ | Влияние на бой | Свойства |
 | ------------- | ------------- | ------------- | ------------- |
 | ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Orders/Capture.png?raw=true)  | захват | -1 | если клетка нейтральна, захватывает её |
-| ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Orders/Recruit.png?raw=true)  | рекрутирование | -1 | если клетка принадлежит вам и в ней ещё ни разу за игру вами не был рекрутирован юнит, создаёт юнита выбранного типа. Он появится в конце раунда с домом в этой клетке. Если враг войдёт в эту клетку до конца раунда, юнит сгорит (в этой клетке можно будет попытаться создать снова). |
+| ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Orders/Recruit.png?raw=true)  | рекрутирование | -1 | если клетка принадлежит вам и в ней ещё ни разу за игру ещё не был рекрутирован юнит, создаёт юнита выбранного типа. Он появится в конце раунда с домом в этой клетке. Если враг войдёт в эту клетку до конца раунда, юнит сгорит (в этой клетке можно будет попытаться создать снова). |
 | ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Orders/Liberate.png?raw=true)  | освобождение | -1 | если клетка принадлежит не вам, делает её нейтральной |
 | ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Orders/Attack.png?raw=true)  | атака | | перемещение в соседнюю клетку |
 | ![](https://github.com/FortsAndMills/Forts-and-Mills/blob/master/Resources/Content/Orders/Go.png?raw=true)  | ход | -1 | перемещение в соседнюю клетку |
